@@ -62,3 +62,12 @@ This system helps researchers and students analyse multiple documents and identi
 ## 👨‍💻 Author
 
 Rohan Swarnkar
+
+<img width="1920" height="1080" alt="Screenshot (527)" src="https://github.com/user-attachments/assets/29dec277-aeb6-4a5f-bfc3-9fc275b62c57" />
+<img width="1920" height="1080" alt="Screenshot (528)" src="https://github.com/user-attachments/assets/78b8aa95-586c-43ad-9988-ab5c8625ffd3" />
+<img width="1920" height="1080" alt="Screenshot (529)" src="https://github.com/user-attachments/assets/4be300e5-6151-4eb0-a8c7-6c492ff5567d" />
+<img width="1920" height="1080" alt="Screenshot (530)" src="https://github.com/user-attachments/assets/39b0cf98-836c-4a21-8ec0-4c0b0e0d9d6c" />
+<img width="1920" height="1080" alt="Screenshot (531)" src="https://github.com/user-attachments/assets/1a33ac27-ce57-47c2-b7b7-07cbc2cd6d60" />
+
+
+
