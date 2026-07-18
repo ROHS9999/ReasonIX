@@ -41,7 +41,8 @@ export default function Input() {
       files.forEach(f => form.append("files", f));
       form.append("url_input", urls.filter(u=>u.trim()).join(","));
       form.append("text_input", textInput);
-      const res  = await fetch("http://127.0.0.1:8000/upload/", { method:"POST", body:form });
+      // const res  = await fetch("http://127.0.0.1:8000/upload/", { method:"POST", body:form });
+      const res  = await fetch("https://reasonix-production.up.railway.app/upload/", { method:"POST", body:form });
       const data = await res.json();
       if (data.error) { setError(data.error); setLoading(false); return; }
       sessionStorage.setItem("analysisResult", JSON.stringify(data));
