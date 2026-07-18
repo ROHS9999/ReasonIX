@@ -1,5 +1,10 @@
 fastapi
 uvicorn
+sentence-transformers
+chromadb
+groq
+fastapi
+uvicorn
 python-multipart
 python-dotenv
 groq

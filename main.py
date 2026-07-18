@@ -33,6 +33,11 @@ sources_data = []
 all_chunks   = []   # flat combined list for FAISS
 faiss_index  = None
 
+import os
+
+groq_api_key = os.getenv("GROQ_API_KEY")
+
+
 from utils import (
     extract_text_from_pdf, clean_text, chunk_text,
     generate_embeddings, create_faiss_index, search_index
@@ -359,6 +364,8 @@ def compare(query: str, source_name: str = ""):
 
         # Build a temporary mini-index if scoped, else use global
         if source_name and search_chunks is not all_chunks:
+            from utils import generate_embeddings, create_faiss_index
+            import numpy as np
             scoped_embeddings = generate_embeddings(search_chunks)
             scoped_index = create_faiss_index(scoped_embeddings)
             indices = search_index(query, scoped_index, min(8, len(search_chunks)))
@@ -373,4 +380,5 @@ def compare(query: str, source_name: str = ""):
         return {"answer": llm_query_answer(query, sentences)}
     except Exception as e:
         traceback.print_exc()
+        return {"answer": f"Error: {e}"}
         return {"answer": f"Error: {e}"}
